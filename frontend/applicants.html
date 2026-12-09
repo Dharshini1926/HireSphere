@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Applicants - HireSphere</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="../index.html">HireSphere</a>
+
+        <div>
+            <a href="dashboard.html" class="btn btn-outline-light btn-sm">Dashboard</a>
+            <a href="manage-jobs.html" class="btn btn-outline-light btn-sm">Manage Jobs</a>
+            <a href="../login.html" class="btn btn-danger btn-sm">Logout</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">
+
+    <h2>View Applicants</h2>
+    <p class="text-muted mb-4">
+        Review candidates who have applied for your job postings.
+    </p>
+
+    <div class="card shadow-sm p-3">
+        <div class="table-responsive">
+
+            <table class="table table-hover align-middle">
+
+                <thead class="table-dark">
+                    <tr>
+                        <th>Candidate Name</th>
+                        <th>Email</th>
+                        <th>Applied Job</th>
+                        <th>Skills</th>
+                        <th>Resume</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="applicantsTable">
+
+                    <tr>
+                        <td>Arun Kumar</td>
+                        <td>arun@example.com</td>
+                        <td>Java Developer</td>
+                        <td>Java, Spring Boot, MySQL</td>
+                        <td>
+                            <button class="btn btn-outline-primary btn-sm"
+                                    onclick="viewResume('Arun Kumar')">
+                                View Resume
+                            </button>
+                        </td>
+                        <td>
+                            <span class="badge bg-warning text-dark">Pending</span>
+                        </td>
+                        <td>
+                            <button class="btn btn-success btn-sm"
+                                    onclick="updateStatus(this, 'Shortlisted')">
+                                Shortlist
+                            </button>
+
+                            <button class="btn btn-danger btn-sm"
+                                    onclick="updateStatus(this, 'Rejected')">
+                                Reject
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Priya Sharma</td>
+                        <td>priya@example.com</td>
+                        <td>Frontend Developer</td>
+                        <td>HTML, CSS, JavaScript</td>
+                        <td>
+                            <button class="btn btn-outline-primary btn-sm"
+                                    onclick="viewResume('Priya Sharma')">
+                                View Resume
+                            </button>
+                        </td>
+                        <td>
+                            <span class="badge bg-warning text-dark">Pending</span>
+                        </td>
+                        <td>
+                            <button class="btn btn-success btn-sm"
+                                    onclick="updateStatus(this, 'Shortlisted')">
+                                Shortlist
+                            </button>
+
+                            <button class="btn btn-danger btn-sm"
+                                    onclick="updateStatus(this, 'Rejected')">
+                                Reject
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Rahul Kumar</td>
+                        <td>rahul@example.com</td>
+                        <td>Python Developer</td>
+                        <td>Python, SQL</td>
+                        <td>
+                            <button class="btn btn-outline-primary btn-sm"
+                                    onclick="viewResume('Rahul Kumar')">
+                                View Resume
+                            </button>
+                        </td>
+                        <td>
+                            <span class="badge bg-success">Shortlisted</span>
+                        </td>
+                        <td>
+                            <button class="btn btn-success btn-sm"
+                                    onclick="updateStatus(this, 'Shortlisted')">
+                                Shortlist
+                            </button>
+
+                            <button class="btn btn-danger btn-sm"
+                                    onclick="updateStatus(this, 'Rejected')">
+                                Reject
+                            </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+
+    <p id="applicantMessage" class="text-success mt-3"></p>
+
+</div>
+
+<script src="../js/applicants.js"></script>
+
+</body>
+</html>
