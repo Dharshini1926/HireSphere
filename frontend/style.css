@@ -1,0 +1,134 @@
+
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #26344a;
+}
+
+/* Logo */
+.navbar-brand {
+    font-size: 27px;
+    color: #102a56;
+}
+
+.navbar-brand span {
+    color: #2563eb;
+}
+
+/* Hero */
+.hero-section {
+    background: linear-gradient(120deg, #102a56, #2563eb);
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero-section p {
+    font-size: 18px;
+    margin: 20px 0 30px;
+}
+
+.search-box {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    gap: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.search-box button {
+    background: #2563eb;
+    color: white;
+    border: #05122e;
+    padding: 13px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Section headings */
+.section-title {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 35px;
+    color: #102a56;
+}
+
+/* Categories */
+.category-card {
+    width: 300px;
+    height: 150px;
+    border: 1px solid rgb(225, 249, 255);
+    padding: 20px  10px;
+    margin: 30px ;
+     border-radius: 5px;
+    background-color: rgb(227, 247, 250);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(182, 22, 22, 0.1);
+}
+
+/* Featured jobs */
+.featured-section {
+    background: #f4f7fc;
+}
+
+.job-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.job-type {
+    background: #e7efff;
+    color: #2563eb;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Footer */
+.footer {
+    background: #102a56;
+    color: white;
+    padding: 25px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 65px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box button {
+        width: 100%;
+    }
+}
