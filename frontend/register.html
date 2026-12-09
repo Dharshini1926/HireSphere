@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | HireSphere</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-7 col-lg-6">
+
+            <div class="card shadow border-0 p-4">
+
+                <h2 class="text-center mb-2">HireSphere</h2>
+
+                <h4 class="text-center">Create Your Account</h4>
+
+                <p class="text-center text-muted">
+                    Join HireSphere and explore new opportunities.
+                </p>
+
+                <form id="registerForm">
+
+                    <!-- User Role -->
+                    <label class="form-label">Register As</label>
+
+                    <select id="role" class="form-select mb-3" required>
+                        <option value="">Select Your Role</option>
+                        <option value="CANDIDATE">Candidate</option>
+                        <option value="RECRUITER">Recruiter</option>
+                    </select>
+
+                    <!-- Common Fields -->
+                    <label class="form-label">Full Name</label>
+                    <input type="text" id="fullName"
+                           class="form-control mb-3"
+                           placeholder="Enter your full name" required>
+
+                    <label class="form-label">Email Address</label>
+                    <input type="email" id="email"
+                           class="form-control mb-3"
+                           placeholder="Enter your email" required>
+
+                    <label class="form-label">Phone Number</label>
+                    <input type="tel" id="phone"
+                           class="form-control mb-3"
+                           placeholder="Enter your phone number"
+                           pattern="[0-9]{10}" required>
+
+                    <!-- Candidate Fields -->
+                    <div id="candidateFields" hidden>
+
+                        <h5 class="mt-3">Candidate Details</h5>
+
+                        <label class="form-label">Highest Qualification</label>
+                        <input type="text" id="qualification"
+                               class="form-control mb-3"
+                               placeholder="Example: B.Tech IT">
+
+                        <label class="form-label">Skills</label>
+                        <input type="text" id="skills"
+                               class="form-control mb-3"
+                               placeholder="Java, Python, SQL">
+
+                        <label class="form-label">Experience Level</label>
+                        <select id="experience" class="form-select mb-3">
+                            <option value="">Select Experience</option>
+                            <option value="FRESHER">Fresher</option>
+                            <option value="EXPERIENCED">Experienced</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Recruiter Fields -->
+                    <div id="recruiterFields" hidden>
+
+                        <h5 class="mt-3">Company Details</h5>
+
+                        <label class="form-label">Company Name</label>
+                        <input type="text" id="companyName"
+                               class="form-control mb-3"
+                               placeholder="Enter company name">
+
+                        <label class="form-label">Company Website</label>
+                        <input type="url" id="companyWebsite"
+                               class="form-control mb-3"
+                               placeholder="https://example.com">
+
+                        <label class="form-label">Company Location</label>
+                        <input type="text" id="companyLocation"
+                               class="form-control mb-3"
+                               placeholder="Enter company location">
+
+                    </div>
+
+                    <!-- Password -->
+                    <label class="form-label">Password</label>
+                    <input type="password" id="password"
+                           class="form-control mb-3"
+                           placeholder="Create password"
+                           minlength="8" required>
+
+                    <label class="form-label">Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                           class="form-control mb-3"
+                           placeholder="Confirm password"
+                           minlength="8" required>
+
+                    <div class="form-check mb-3">
+                        <input type="checkbox" id="terms"
+                               class="form-check-input" required>
+                        <label class="form-check-label" for="terms">
+                            I agree to the Terms and Conditions.
+                        </label>
+                    </div>
+
+                    <button type="submit"
+                            class="btn btn-primary w-100">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <p class="text-center mt-3">
+                    Already have an account?
+                    <a href="login.html">Login</a>
+                </p>
+
+                <p class="text-center">
+                    <a href="index.html">Back to Home</a>
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+</html>
